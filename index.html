@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PlaCEN — Student Dashboard (Prototype)</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">PlacementPro</div>
+        <nav class="main-nav-links">
+          <a href="index.html" class="nav-link active">Dashboard</a>
+          <a href="profile.html" class="nav-link">Profile</a>
+          <a href="#" class="nav-link">Applications</a>
+          <a href="#" class="nav-link">Jobs</a>
+        </nav>
+        <div class="user">Welcome, <strong>John Doe</strong>
+          <span class="avatar">JD</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-grid">
+      <section class="hero">
+        <h1>Student Dashboard</h1>
+        <p class="muted">Track your placement journey and manage your profile</p>
+
+        <div class="stats-grid">
+          <div class="card stat-card">
+            <div class="stat-icon">👤</div>
+            <div class="stat-body">
+              <div class="stat-title">Profile Status</div>
+              <div class="stat-value">85%</div>
+            </div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-icon">📄</div>
+            <div class="stat-body">
+              <div class="stat-title">Applications</div>
+              <div class="stat-value">12</div>
+            </div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-icon">⏱️</div>
+            <div class="stat-body">
+              <div class="stat-title">Interviews</div>
+              <div class="stat-value">3</div>
+            </div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-icon">🎉</div>
+            <div class="stat-body">
+              <div class="stat-title">Offers</div>
+              <div class="stat-value">1</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="left-col">
+            <div class="card profile-mgmt">
+              <h3>Profile Management</h3>
+              <div class="quick-actions">
+                <a href="profile.html#basic-info" class="action">✏️ Edit Profile</a>
+                <a href="profile.html#resume" class="action outline">📤 Upload Resume</a>
+                <a href="profile.html#skills" class="action">🧪 Skills Assessment</a>
+                <a href="profile.html#academic" class="action outline">📚 Academic Records</a>
+              </div>
+            </div>
+
+            <div class="card recent-apps">
+              <h3>Recent Applications</h3>
+              <ul class="applications">
+                <li>
+                  <div class="app-left"><span class="logo">TCS</span>
+                  <div class="app-info"><strong>Software Developer</strong><div class="muted">Applied 2 days ago</div></div></div>
+                  <div class="badge yellow">Under Review</div>
+                </li>
+                <li>
+                  <div class="app-left"><span class="logo green">INF</span>
+                  <div class="app-info"><strong>System Engineer</strong><div class="muted">Applied 5 days ago</div></div></div>
+                  <div class="badge green">Shortlisted</div>
+                </li>
+                <li>
+                  <div class="app-left"><span class="logo purple">WIP</span>
+                  <div class="app-info"><strong>Data Analyst</strong><div class="muted">Applied 1 week ago</div></div></div>
+                  <div class="badge blue">Interview Scheduled</div>
+                </li>
+              </ul>
+              <a class="view-all" href="#">View All Applications →</a>
+            </div>
+            
+            <!-- Alumni Mentors -->
+            <div class="card mentors-card">
+              <h3>Alumni Mentors</h3>
+              <input id="mentorSearch" type="search" placeholder="Search mentors by name or expertise" />
+              <div class="mentor-list" id="mentorList">
+                <!-- Mentor items rendered by JS -->
+              </div>
+              <a class="view-all" href="#" id="viewAllMentors">View all mentors →</a>
+            </div>
+
+          </div>
+
+          <aside class="right-col">
+            <div class="card completion">
+              <h3>Profile Completion</h3>
+              <div class="progress-row"><span>Personal Info</span><span>100%</span>
+                <div class="progress"><div style="--p:100%"></div></div>
+              </div>
+              <div class="progress-row"><span>Academic Records</span><span>90%</span>
+                <div class="progress"><div style="--p:90%"></div></div>
+              </div>
+              <div class="progress-row"><span>Skills & Certifications</span><span>75%</span>     
+                <div class="progress"><div style="--p:75%"></div></div>
+              </div>
+              <div class="progress-row"><span>Resume</span><span>60%</span>
+                <div class="progress"><div style="--p:60%"></div></div>
+              </div>
+            </div>
+
+            <div class="card skill-analytics">
+              <h3>Skill Analytics</h3>
+              <div class="skill"><span>Java Programming</span><span>85%</span>
+                <div class="small-progress"><div style="--p:85%"></div></div>
+              </div>
+              <div class="skill"><span>Data Structures</span><span>70%</span>
+                <div class="small-progress"><div style="--p:70%"></div></div>
+              </div>
+              <div class="skill"><span>Web Development</span><span>60%</span>
+                <div class="small-progress"><div style="--p:60%"></div></div>
+              </div>
+              <div class="skill"><span>Database Management</span><span>45%</span>
+                <div class="small-progress"><div style="--p:45%"></div></div>
+              </div>
+              <button class="primary full">Take Skill Assessment</button>
+            </div>
+
+            <div class="card quicks">
+              <h3>Quick Actions</h3>
+              <button class="action outline full">🔎 Browse Job Openings</button>
+              <button class="action outline full">📅 Schedule Mock Interview</button>
+              <button class="action outline full">📊 View Analytics</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">PlaCEN — Prototype UI • Demo only</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
